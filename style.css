@@ -1,0 +1,15 @@
+/* External CSS for Day Theme */
+.day {
+  background-color: skyblue;  /* light sky color */
+  color: black;               /* text color */
+  padding: 30px;              /* space inside the section */
+  text-align: center;         /* center the text */
+}
+
+.day h2 {
+  font-size: 2em;             /* bigger heading */
+}
+
+.day p {
+  font-size: 1.2em;           /* slightly larger paragraph */
+}
